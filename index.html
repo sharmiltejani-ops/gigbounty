@@ -439,4 +439,1057 @@
                         <!-- Quick Actions 4-Grid (Real App) -->
                         <div class="grid grid-cols-4 gap-2 mb-4">
                             <!-- All Tasks -->
-                            <div onclick="switchAppTab('tasks')" class="bg-[#111623] border border-gray-800 rounded-xl p-2.5 flex flex-co
+                            <div onclick="switchAppTab('tasks')" class="bg-[#111623] border border-gray-800 rounded-xl p-2.5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-purple-500 transition">
+                                <div class="w-9 h-9 rounded-full bg-blue-500/10 text-blue-400 flex items-center justify-center text-sm mb-1">
+                                    <i class="fa-solid fa-list-check"></i>
+                                </div>
+                                <span class="text-[10px] font-bold text-white">All Tasks</span>
+                            </div>
+                            <!-- Telegram -->
+                            <a href="https://t.me/gigbounty" target="_blank" class="bg-[#111623] border border-gray-800 rounded-xl p-2.5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-blue-400 transition">
+                                <div class="w-9 h-9 rounded-full bg-sky-500/10 text-sky-400 flex items-center justify-center text-sm mb-1">
+                                    <i class="fa-brands fa-telegram"></i>
+                                </div>
+                                <span class="text-[10px] font-bold text-white">Telegram</span>
+                            </a>
+                            <!-- Offers (Highlighted with NEW badge & Giftbox) -->
+                            <div onclick="switchAppTab('offers')" class="relative bg-gradient-to-b from-purple-900/70 to-[#111623] border-2 border-amber-400/90 rounded-xl p-2.5 flex flex-col items-center justify-center text-center cursor-pointer shadow-[0_0_15px_rgba(251,191,36,0.3)] hover:scale-105 transition">
+                                <span class="absolute -top-1.5 -right-1 bg-gradient-to-r from-red-500 to-pink-500 text-white text-[7px] font-black px-1.5 py-0.5 rounded-full border border-yellow-200 shadow">NEW</span>
+                                <div class="w-9 h-9 rounded-full bg-amber-500/20 text-amber-300 flex items-center justify-center text-sm mb-1">
+                                    <i class="fa-solid fa-gift animate-bounce"></i>
+                                </div>
+                                <span class="text-[10px] font-extrabold text-yellow-300">Offers</span>
+                            </div>
+                            <!-- Invite & Earn -->
+                            <div onclick="openReferModalMockup()" class="bg-[#111623] border border-gray-800 rounded-xl p-2.5 flex flex-col items-center justify-center text-center cursor-pointer hover:border-pink-500 transition">
+                                <div class="w-9 h-9 rounded-full bg-pink-500/10 text-pink-400 flex items-center justify-center text-sm mb-1">
+                                    <i class="fa-solid fa-user-plus"></i>
+                                </div>
+                                <span class="text-[10px] font-bold text-white">Invite</span>
+                            </div>
+                        </div>
+
+                        <!-- Promo Banner Card: Answer Questions -->
+                        <div onclick="switchAppTab('tasks')" class="task-card-questions rounded-2xl p-3.5 flex items-center justify-between cursor-pointer shadow-lg hover:opacity-95 transition">
+                            <div>
+                                <span class="text-[9px] font-black uppercase tracking-wider bg-black/30 px-2 py-0.5 rounded-full text-white">EARN COINS</span>
+                                <h5 class="text-xs font-extrabold text-white mt-1">Answer Questions</h5>
+                                <p class="text-[10px] text-white/90">Take surveys &amp; get +15 Coins each</p>
+                            </div>
+                            <div class="w-9 h-9 rounded-full bg-white/20 flex items-center justify-center text-white text-base">
+                                <i class="fa-solid fa-arrow-right"></i>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- ============================================== -->
+                    <!-- SCREEN 2: TASKS SCREEN                         -->
+                    <!-- ============================================== -->
+                    <div id="screen-tasks" class="app-screen px-4 pt-2">
+                        
+                        <div class="mb-3">
+                            <h3 class="text-base font-black text-white flex items-center gap-2">
+                                <i class="fa-solid fa-layer-group text-pink-500"></i> Task &amp; Earn
+                            </h3>
+                            <p class="text-[11px] text-gray-400">Complete tasks to earn unlimited coins</p>
+                        </div>
+
+                        <!-- 1. Math Quiz Card -->
+                        <div class="task-card-math rounded-2xl p-4 mb-3 text-white relative overflow-hidden shadow-lg">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <span class="text-[9px] font-bold uppercase tracking-wider bg-black/25 px-2 py-0.5 rounded-full">BRAIN CHALLENGE</span>
+                                    <h4 class="text-sm font-extrabold mt-1">Math Quiz</h4>
+                                    <p class="text-[11px] text-white/90 max-w-[200px] mt-0.5">Solve simple calculations in 15 seconds. Win +10 Coins per question!</p>
+                                </div>
+                                <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-calculator"></i>
+                                </div>
+                            </div>
+                            <div class="mt-3 flex items-center justify-between pt-2 border-t border-white/15">
+                                <span class="text-[10px] font-bold text-white/90">Daily Limit: 10/10</span>
+                                <span class="text-[10px] font-extrabold bg-white text-teal-800 px-2.5 py-0.5 rounded-full">Play Now</span>
+                            </div>
+                        </div>
+
+                        <!-- 2. Answer Questions / Surveys Card -->
+                        <div class="task-card-questions rounded-2xl p-4 mb-3 text-white relative overflow-hidden shadow-lg">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <span class="text-[9px] font-bold uppercase tracking-wider bg-black/25 px-2 py-0.5 rounded-full">OPINION SURVEYS</span>
+                                    <h4 class="text-sm font-extrabold mt-1">Answer Questions</h4>
+                                    <p class="text-[11px] text-white/90 max-w-[200px] mt-0.5">Answer 3-5 simple questions about daily topics &amp; earn +15 Coins!</p>
+                                </div>
+                                <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-square-check"></i>
+                                </div>
+                            </div>
+                            <div class="mt-3 flex items-center justify-between pt-2 border-t border-white/15">
+                                <span class="text-[10px] font-bold text-white/90">Instant Credit</span>
+                                <span class="text-[10px] font-extrabold bg-white text-orange-800 px-2.5 py-0.5 rounded-full">Start Survey</span>
+                            </div>
+                        </div>
+
+                        <!-- 3. Word Puzzle Card -->
+                        <div class="task-card-word rounded-2xl p-4 mb-3 text-white relative overflow-hidden shadow-lg">
+                            <div class="flex justify-between items-start">
+                                <div>
+                                    <span class="text-[9px] font-bold uppercase tracking-wider bg-black/25 px-2 py-0.5 rounded-full">VOCABULARY</span>
+                                    <h4 class="text-sm font-extrabold mt-1">Word Puzzle</h4>
+                                    <p class="text-[11px] text-white/90 max-w-[200px] mt-0.5">Unscramble letters to find the correct word. Earn +12 Coins!</p>
+                                </div>
+                                <div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center text-lg">
+                                    <i class="fa-solid fa-spell-check"></i>
+                                </div>
+                            </div>
+                            <div class="mt-3 flex items-center justify-between pt-2 border-t border-white/15">
+                                <span class="text-[10px] font-bold text-white/90">Skill Game</span>
+                                <span class="text-[10px] font-extrabold bg-white text-indigo-800 px-2.5 py-0.5 rounded-full">Play Puzzle</span>
+                            </div>
+                        </div>
+
+                        <!-- Daily Streak Mini View -->
+                        <div class="bg-[#111623] border border-gray-800 rounded-2xl p-3">
+                            <div class="flex justify-between items-center mb-2">
+                                <span class="text-xs font-bold text-yellow-400 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-fire text-orange-500"></i> 7-Day Bonus Strike
+                                </span>
+                                <span class="text-[10px] text-gray-400 font-semibold">Up to 700 Coins/wk</span>
+                            </div>
+                            <div class="grid grid-cols-7 gap-1 text-center">
+                                <div class="bg-gray-800/80 rounded-lg p-1 text-[9px] text-gray-400"><span>M</span><br><b class="text-yellow-400">100</b></div>
+                                <div class="bg-gray-800/80 rounded-lg p-1 text-[9px] text-gray-400"><span>T</span><br><b class="text-yellow-400">100</b></div>
+                                <div class="bg-indigo-600 rounded-lg p-1 text-[9px] text-white font-bold border border-indigo-400"><span>W</span><br><b class="text-yellow-300">100</b></div>
+                                <div class="bg-gray-800/80 rounded-lg p-1 text-[9px] text-gray-400"><span>T</span><br><b class="text-yellow-400">100</b></div>
+                                <div class="bg-gray-800/80 rounded-lg p-1 text-[9px] text-gray-400"><span>F</span><br><b class="text-yellow-400">100</b></div>
+                                <div class="bg-gray-800/80 rounded-lg p-1 text-[9px] text-gray-400"><span>S</span><br><b class="text-yellow-400">100</b></div>
+                                <div class="bg-gray-800/80 rounded-lg p-1 text-[9px] text-gray-400"><span>S</span><br><b class="text-yellow-400">100</b></div>
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- ============================================== -->
+                    <!-- SCREEN 3: GAMES SCREEN (2 FEATURED 3D GAMES)   -->
+                    <!-- ============================================== -->
+                    <div id="screen-games" class="app-screen px-4 pt-2">
+
+                        <div class="mb-3">
+                            <h3 class="text-base font-black text-white flex items-center gap-2">
+                                <i class="fa-solid fa-gamepad text-purple-400"></i> Play &amp; Earn Games
+                            </h3>
+                            <p class="text-[11px] text-gray-400">Play 3D arcade games &amp; earn instant coins</p>
+                        </div>
+
+                        <!-- Block Blast 3D Card -->
+                        <div class="bg-gradient-to-b from-[#2A104A] to-[#120624] border-2 border-purple-400/70 rounded-2xl p-4 mb-3 shadow-[0_6px_0_#1E0836]">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[9px] font-black uppercase bg-purple-500/20 text-purple-300 border border-purple-400/30 px-2 py-0.5 rounded-full">PUZZLE &amp; STRATEGY</span>
+                                <span class="text-[10px] font-extrabold text-amber-400 flex items-center gap-1"><i class="fa-solid fa-coins"></i> Instant Coins</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center text-white text-xl shadow-lg">
+                                    <i class="fa-solid fa-cubes"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-black text-white">Block Blast</h4>
+                                    <p class="text-[10px] text-gray-300">Clear rows &amp; columns for combo rewards!</p>
+                                </div>
+                            </div>
+                            <div class="mt-3 w-full py-2 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 text-gray-950 font-black text-[11px] text-center">
+                                PLAY NOW ▶
+                            </div>
+                        </div>
+
+                        <!-- Fruit Slash 3D Card -->
+                        <div class="bg-gradient-to-b from-[#2A104A] to-[#120624] border-2 border-purple-400/70 rounded-2xl p-4 mb-3 shadow-[0_6px_0_#1E0836]">
+                            <div class="flex items-center justify-between mb-2">
+                                <span class="text-[9px] font-black uppercase bg-pink-500/20 text-pink-300 border border-pink-400/30 px-2 py-0.5 rounded-full">ARCADE ACTION</span>
+                                <span class="text-[10px] font-extrabold text-amber-400 flex items-center gap-1"><i class="fa-solid fa-coins"></i> High Score Bonus</span>
+                            </div>
+                            <div class="flex items-center gap-3">
+                                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-rose-500 to-orange-500 flex items-center justify-center text-white text-xl shadow-lg">
+                                    <i class="fa-solid fa-apple-whole"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-black text-white">Fruit Slash</h4>
+                                    <p class="text-[10px] text-gray-300">Slice fruits fast &amp; dodge explosive bombs!</p>
+                                </div>
+                            </div>
+                            <div class="mt-3 w-full py-2 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 text-gray-950 font-black text-[11px] text-center">
+                                PLAY NOW ▶
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <!-- ============================================== -->
+                    <!-- SCREEN 3B: OFFERS SCREEN (PLAY STORE + PROOF)  -->
+                    <!-- ============================================== -->
+                    <div id="screen-offers" class="app-screen px-4 pt-2">
+
+                        <div class="flex items-center justify-between mb-3">
+                            <div>
+                                <h3 class="text-base font-black text-white flex items-center gap-2">
+                                    <i class="fa-solid fa-gift text-amber-400"></i> App Offers
+                                </h3>
+                                <p class="text-[11px] text-gray-400">Install games &amp; submit level proof</p>
+                            </div>
+                            <button onclick="switchAppTab('home')" class="text-[10px] font-bold text-purple-300 bg-purple-500/15 px-2.5 py-1 rounded-full">
+                                <i class="fa-solid fa-arrow-left"></i> Back
+                            </button>
+                        </div>
+
+                        <!-- Arrow Escape Quest Offer Card -->
+                        <div class="bg-gradient-to-b from-[#2A104A] to-[#120624] border-2 border-purple-400/70 rounded-2xl p-4 mb-3 shadow-[0_6px_0_#1E0836]">
+                            <div class="flex items-center justify-between mb-3">
+                                <span class="text-[9px] font-black uppercase bg-emerald-500/20 text-emerald-300 border border-emerald-400/30 px-2 py-0.5 rounded-full flex items-center gap-1">
+                                    <i class="fa-brands fa-google-play"></i> PLAY STORE TASK
+                                </span>
+                                <span class="text-[11px] font-black text-gray-950 bg-gradient-to-r from-yellow-300 to-amber-500 px-2.5 py-0.5 rounded-full border border-yellow-100 shadow">
+                                    +10000 Coins
+                                </span>
+                            </div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <div class="w-12 h-12 rounded-xl bg-gradient-to-br from-blue-500 to-indigo-600 flex items-center justify-center text-white text-xl shadow-lg">
+                                    <i class="fa-solid fa-arrows-turn-right"></i>
+                                </div>
+                                <div class="flex-1">
+                                    <h4 class="text-sm font-black text-white">Arrow Escape Quest</h4>
+                                    <p class="text-[10px] text-purple-300 font-bold">Choco Games • Google Play</p>
+                                    <p class="text-[10px] text-gray-300">Install, complete levels &amp; earn up to 10,000 Coins!</p>
+                                </div>
+                            </div>
+                            <a href="https://play.google.com/store/apps/details?id=com.choco.animation.arrow" target="_blank" class="block w-full py-2 rounded-xl bg-gradient-to-r from-amber-400 to-orange-500 text-gray-950 font-black text-[11px] text-center mb-2">
+                                INSTALL &amp; EARN ▶
+                            </a>
+                            <a href="https://cool-cendol-d5b209.netlify.app/" target="_blank" class="block w-full py-2 rounded-xl bg-gradient-to-r from-emerald-500 to-emerald-600 text-white font-black text-[11px] text-center border border-emerald-300/40">
+                                SUBMIT LEVEL PROOF 📤
+                            </a>
+                        </div>
+
+                    </div>
+
+                    <!-- ============================================== -->
+                    <!-- SCREEN 3: WALLET SCREEN                        -->
+                    <!-- ============================================== -->
+                    <div id="screen-wallet" class="app-screen px-4 pt-2">
+                        
+                        <div class="mb-3">
+                            <h3 class="text-base font-black text-white flex items-center gap-2">
+                                <i class="fa-solid fa-wallet text-purple-400"></i> My Wallet
+                            </h3>
+                            <p class="text-[11px] text-gray-400">Manage earnings and redeem real rewards</p>
+                        </div>
+
+                        <!-- Wallet Balance Card (Neon Glow) -->
+                        <div class="rounded-2xl p-4 mb-3 relative overflow-hidden text-white shadow-xl" style="background: linear-gradient(135deg, #312E81 0%, #4338CA 50%, #6366F1 100%);">
+                            <p class="text-[10px] font-bold uppercase tracking-wider text-indigo-200">Available Balance</p>
+                            <div class="flex items-baseline gap-2 mt-1">
+                                <span class="text-3xl font-black font-outfit">160</span>
+                                <span class="text-sm font-bold text-indigo-200">Coins</span>
+                            </div>
+                            <div class="inline-block px-2.5 py-0.5 mt-2 rounded-full bg-black/30 border border-white/10 text-[11px] font-bold text-emerald-300">
+                                ≈ ₹1.60 INR
+                            </div>
+                            <i class="fa-solid fa-coins text-5xl text-white/10 absolute top-4 right-4"></i>
+                        </div>
+
+                        <!-- Method Toggle Pills (UPI vs Gift Cards) -->
+                        <div class="bg-[#1A2133] p-1 rounded-xl flex mb-3 border border-gray-700/60">
+                            <button id="mockup-tab-upi" onclick="toggleWalletMockupMethod('upi')" class="flex-1 py-1.5 rounded-lg text-xs font-extrabold text-white bg-purple-600 shadow-md transition flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-bolt text-yellow-300 text-[10px]"></i> UPI Cash
+                            </button>
+                            <button id="mockup-tab-cards" onclick="toggleWalletMockupMethod('cards')" class="flex-1 py-1.5 rounded-lg text-xs font-bold text-gray-400 hover:text-white transition flex items-center justify-center gap-1.5">
+                                <i class="fa-solid fa-gift text-[10px]"></i> Gift Cards
+                            </button>
+                        </div>
+
+                        <!-- UPI Content -->
+                        <div id="mockup-method-upi" class="space-y-3">
+                            <div class="grid grid-cols-3 gap-2">
+                                <div onclick="selectWithdrawMockup(10, 1000, this)" class="withdraw-chip bg-[#1A2133] border-2 border-pink-500 rounded-xl p-2.5 text-center cursor-pointer transition">
+                                    <h5 class="text-sm font-black text-white">₹10</h5>
+                                    <p class="text-[9px] text-gray-400 font-semibold">1000 Coins</p>
+                                </div>
+                                <div onclick="selectWithdrawMockup(25, 2500, this)" class="withdraw-chip bg-[#1A2133] border border-gray-700 rounded-xl p-2.5 text-center cursor-pointer transition">
+                                    <h5 class="text-sm font-black text-white">₹25</h5>
+                                    <p class="text-[9px] text-gray-400 font-semibold">2500 Coins</p>
+                                </div>
+                                <div onclick="selectWithdrawMockup(50, 5000, this)" class="withdraw-chip bg-[#1A2133] border border-gray-700 rounded-xl p-2.5 text-center cursor-pointer transition">
+                                    <h5 class="text-sm font-black text-white">₹50</h5>
+                                    <p class="text-[9px] text-gray-400 font-semibold">5000 Coins</p>
+                                </div>
+                            </div>
+
+                            <!-- UPI Input -->
+                            <div class="bg-[#111623] border border-gray-700 rounded-xl px-3 py-2 flex items-center gap-2">
+                                <i class="fa-solid fa-at text-purple-400 text-xs"></i>
+                                <input type="text" placeholder="Enter UPI ID (e.g. name@upi)" value="user@okhdfcbank" class="bg-transparent text-white text-xs w-full outline-none font-medium">
+                            </div>
+
+                            <button onclick="alert('In the live Android app, this executes an instant UPI cashout verification!')" class="btn-gradient w-full text-white text-xs font-bold py-2.5 rounded-xl shadow-lg active:scale-95 transition flex items-center justify-center gap-2">
+                                <i class="fa-solid fa-arrow-right"></i> Withdraw to UPI
+                            </button>
+                        </div>
+
+                        <!-- Gift Cards Content -->
+                        <div id="mockup-method-cards" class="space-y-3 hidden">
+                            <!-- Play Store -->
+                            <div class="bg-[#1A2133] border border-gray-700 rounded-xl p-3 flex items-center justify-between">
+                                <div class="flex items-center gap-2.5">
+                                    <div class="w-8 h-8 rounded-lg bg-emerald-500/20 text-emerald-400 flex items-center justify-center text-sm">
+                                        <i class="fa-brands fa-google-play"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="text-xs font-bold text-white">Google Play Code</h5>
+                                        <p class="text-[10px] text-gray-400">₹10, ₹25, ₹50 codes to email</p>
+                                    </div>
+                                </div>
+                                <span class="text-[10px] font-bold text-emerald-400 bg-emerald-500/10 px-2 py-0.5 rounded-md">Redeem</span>
+                            </div>
+
+                            <!-- Amazon -->
+                            <div class="bg-[#1A2133] border border-gray-700 rounded-xl p-3 flex items-center justify-between">
+                                <div class="flex items-center gap-2.5">
+                                    <div class="w-8 h-8 rounded-lg bg-amber-500/20 text-amber-400 flex items-center justify-center text-sm">
+                                        <i class="fa-brands fa-amazon"></i>
+                                    </div>
+                                    <div>
+                                        <h5 class="text-xs font-bold text-white">Amazon Gift Card</h5>
+                                        <p class="text-[10px] text-gray-400">Digital code to delivery email</p>
+                                    </div>
+                                </div>
+                                <span class="text-[10px] font-bold text-amber-400 bg-amber-500/10 px-2 py-0.5 rounded-md">Redeem</span>
+                            </div>
+
+                            <!-- Delivery Email Input -->
+                            <div class="bg-[#111623] border border-gray-700 rounded-xl px-3 py-2 flex items-center gap-2">
+                                <i class="fa-regular fa-envelope text-gray-400 text-xs"></i>
+                                <input type="email" placeholder="Your Delivery Email" value="user@example.com" class="bg-transparent text-white text-xs w-full outline-none font-medium">
+                            </div>
+                        </div>
+
+
+
+                    </div>
+
+                    <!-- ============================================== -->
+                    <!-- SCREEN 4: LEADERBOARD SCREEN                   -->
+                    <!-- ============================================== -->
+                    <div id="screen-leaderboard" class="app-screen px-4 pt-2">
+                        
+                        <div class="flex justify-between items-center mb-3">
+                            <div>
+                                <h3 class="text-base font-black text-white flex items-center gap-1.5">
+                                    <i class="fa-solid fa-trophy text-yellow-400"></i> Weekly Rankings
+                                </h3>
+                                <p class="text-[10px] text-gray-400">Compete &amp; win massive coin rewards</p>
+                            </div>
+                            <span class="text-[9px] font-extrabold bg-green-500/15 text-green-400 border border-green-500/30 px-2 py-0.5 rounded-full">
+                                <i class="fa-solid fa-clock"></i> Active
+                            </span>
+                        </div>
+
+                        <!-- Podium Layout (Real App Podium) -->
+                        <div class="flex items-end justify-center gap-2 h-44 mb-3 pt-2">
+                            <!-- Rank 2 -->
+                            <div class="flex flex-col items-center">
+                                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=MR" class="w-9 h-9 rounded-full bg-teal-800 border-2 border-gray-400 mb-1" alt="Rank 2">
+                                <span class="text-[10px] font-bold text-white">MR</span>
+                                <span class="text-[9px] text-pink-400 font-extrabold flex items-center gap-0.5">6 <i class="fa-solid fa-gem text-[7px]"></i></span>
+                                <div class="w-16 h-16 bg-gradient-to-t from-gray-800 to-gray-600 rounded-t-lg flex flex-col items-center justify-start pt-1.5 shadow-md">
+                                    <span class="text-base font-black text-white">2</span>
+                                    <span class="text-[8px] text-gray-300">10k Coins</span>
+                                </div>
+                            </div>
+
+                            <!-- Rank 1 -->
+                            <div class="flex flex-col items-center relative">
+                                <i class="fa-solid fa-crown text-yellow-400 text-xs absolute -top-3 left-1/2 -translate-x-1/2 drop-shadow"></i>
+                                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Sharmil&backgroundColor=ff0000" class="w-11 h-11 rounded-full bg-red-600 border-2 border-yellow-400 mb-1 shadow-lg" alt="Rank 1">
+                                <span class="text-[11px] font-extrabold text-white">Sharmil</span>
+                                <span class="text-[9px] text-pink-400 font-extrabold flex items-center gap-0.5">10 <i class="fa-solid fa-gem text-[7px]"></i></span>
+                                <div class="w-20 h-24 bg-gradient-to-t from-yellow-700 to-yellow-500 rounded-t-lg flex flex-col items-center justify-start pt-1.5 shadow-lg border-t border-yellow-300">
+                                    <span class="text-xl font-black text-white">1</span>
+                                    <span class="text-[9px] font-extrabold text-white">50k Coins</span>
+                                </div>
+                            </div>
+
+                            <!-- Rank 3 -->
+                            <div class="flex flex-col items-center">
+                                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Krish" class="w-9 h-9 rounded-full bg-teal-700 border-2 border-amber-600 mb-1" alt="Rank 3">
+                                <span class="text-[10px] font-bold text-white">Krish</span>
+                                <span class="text-[9px] text-pink-400 font-extrabold flex items-center gap-0.5">9 <i class="fa-solid fa-gem text-[7px]"></i></span>
+                                <div class="w-16 h-12 bg-gradient-to-t from-orange-950 to-orange-700 rounded-t-lg flex flex-col items-center justify-start pt-1.5 shadow-md">
+                                    <span class="text-base font-black text-white">3</span>
+                                    <span class="text-[8px] text-orange-200">5k Coins</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Rule Notice -->
+                        <div class="bg-pink-500/10 border border-pink-500/20 rounded-xl p-2.5 mb-2.5 flex items-start gap-2 text-[10px] text-pink-200">
+                            <i class="fa-solid fa-circle-info text-pink-400 mt-0.5"></i>
+                            <span>Minimum 500 Pink Diamonds required to qualify for weekly payouts.</span>
+                        </div>
+
+                        <!-- Current User Rank Row -->
+                        <div class="bg-[#111623] border border-gray-700 rounded-xl p-2.5 flex items-center justify-between">
+                            <div class="flex items-center gap-2">
+                                <span class="text-xs font-black text-gray-400 w-5">#42</span>
+                                <img src="https://api.dicebear.com/7.x/bottts/svg?seed=GigUser&backgroundColor=ff007a" class="w-7 h-7 rounded-full bg-gray-800" alt="You">
+                                <span class="text-xs font-bold text-white">You</span>
+                            </div>
+                            <span class="text-xs font-bold text-pink-400 flex items-center gap-1">180 <i class="fa-solid fa-gem text-[9px]"></i></span>
+                        </div>
+
+                    </div>
+
+                    <!-- Bottom App Navigation Bar (Simulates Real App 5 Tabs) -->
+                    <div class="phone-bottom-nav select-none">
+                        <div id="tab-btn-home" onclick="switchAppTab('home')" class="app-nav-btn active">
+                            <i class="fa-solid fa-house text-sm"></i>
+                            <span class="text-[9px] font-bold">Home</span>
+                        </div>
+                        <div id="tab-btn-tasks" onclick="switchAppTab('tasks')" class="app-nav-btn">
+                            <i class="fa-solid fa-list-check text-sm"></i>
+                            <span class="text-[9px] font-bold">Tasks</span>
+                        </div>
+                        <div id="tab-btn-games" onclick="switchAppTab('games')" class="app-nav-btn">
+                            <i class="fa-solid fa-gamepad text-sm"></i>
+                            <span class="text-[9px] font-bold">Games</span>
+                        </div>
+                        <div id="tab-btn-wallet" onclick="switchAppTab('wallet')" class="app-nav-btn">
+                            <i class="fa-solid fa-wallet text-sm"></i>
+                            <span class="text-[9px] font-bold">Wallet</span>
+                        </div>
+                        <div id="tab-btn-leaderboard" onclick="switchAppTab('leaderboard')" class="app-nav-btn">
+                            <i class="fa-solid fa-trophy text-sm"></i>
+                            <span class="text-[9px] font-bold">Rankings</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+
+    <!-- 4. Play & Earn (Features / Real App Modules) -->
+    <section id="how-to-earn" class="py-20 md:py-28 px-4 sm:px-6 bg-[#0B0E17] relative">
+        <div class="max-w-7xl mx-auto">
+            
+            <div class="text-center mb-16 md:mb-20">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-blue-500/10 text-blue-400 text-xs font-bold mb-3 border border-blue-500/20">
+                    <i class="fa-solid fa-gamepad"></i> SKILL-BASED ACTIVITIES
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black font-outfit mb-4">
+                    Play Games, Solve &amp; <span class="text-gradient-purple">Earn Every Day</span>
+                </h2>
+                <p class="text-gray-400 text-sm md:text-base max-w-2xl mx-auto px-2">
+                    Every task in GigBounty is designed to be engaging, fair, and instantly rewarded. Earn both Coins for payouts and Pink Diamonds for weekly rankings.
+                </p>
+            </div>
+
+            <!-- 3 Main Tasks Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+                
+                <!-- Math Quiz -->
+                <div class="app-surface app-surface-hover rounded-3xl p-6 md:p-8 flex flex-col justify-between shadow-xl relative overflow-hidden group">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-teal-500/15 border border-teal-500/30 flex items-center justify-center text-teal-400 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-calculator"></i>
+                        </div>
+                        <h3 class="text-2xl font-black font-outfit text-white mb-2">Math Quiz</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Put your speed to the test! Answer quick arithmetic questions with a 15-second timer. Each correct solution awards +10 Coins immediately.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-gray-800 flex items-center justify-between text-xs font-bold text-teal-400">
+                        <span>10 Daily Chances</span>
+                        <span class="flex items-center gap-1">+10 Coins <i class="fa-solid fa-coins text-yellow-400"></i></span>
+                    </div>
+                </div>
+
+                <!-- Answer Questions / Surveys -->
+                <div class="app-surface app-surface-hover rounded-3xl p-6 md:p-8 flex flex-col justify-between shadow-xl relative overflow-hidden group">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-check-double"></i>
+                        </div>
+                        <h3 class="text-2xl font-black font-outfit text-white mb-2">Answer Questions</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Complete simple, non-intrusive 3 to 5 question surveys on consumer habits, lifestyle, and media preferences to earn +15 Coins per survey.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-gray-800 flex items-center justify-between text-xs font-bold text-amber-400">
+                        <span>Instant Verification</span>
+                        <span class="flex items-center gap-1">+15 Coins <i class="fa-solid fa-coins text-yellow-400"></i></span>
+                    </div>
+                </div>
+
+                <!-- Word Puzzle -->
+                <div class="app-surface app-surface-hover rounded-3xl p-6 md:p-8 flex flex-col justify-between shadow-xl relative overflow-hidden group">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center text-purple-400 text-2xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-spell-check"></i>
+                        </div>
+                        <h3 class="text-2xl font-black font-outfit text-white mb-2">Word Puzzle</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Unscramble jumbled letter tiles to form correct words. Boost vocabulary, train memory, and pocket +12 Coins for every solved puzzle.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-gray-800 flex items-center justify-between text-xs font-bold text-purple-400">
+                        <span>Daily Vocabulary</span>
+                        <span class="flex items-center gap-1">+12 Coins <i class="fa-solid fa-coins text-yellow-400"></i></span>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Games & Featured App Offers Highlight Row -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-6xl mx-auto mt-6">
+                <!-- 3D Mini-Games: Block Blast & Fruit Slash -->
+                <div class="app-surface app-surface-hover rounded-3xl p-6 md:p-8 flex flex-col justify-between shadow-xl border border-purple-500/30">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-pink-500/15 border border-pink-500/30 flex items-center justify-center text-pink-400 text-2xl mb-6">
+                            <i class="fa-solid fa-gamepad"></i>
+                        </div>
+                        <h3 class="text-2xl font-black font-outfit text-white mb-2">Block Blast &amp; Fruit Slash</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Enjoy two action-packed arcade mini-games right inside GigBounty! Clear combos in Block Blast or slice fruits in Fruit Slash to earn extra coins.
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-gray-800 flex items-center justify-between text-xs font-bold text-pink-400">
+                        <span>2 Featured Arcade Games</span>
+                        <span class="flex items-center gap-1">Instant Rewards <i class="fa-solid fa-coins text-yellow-400"></i></span>
+                    </div>
+                </div>
+
+                <!-- App Offers & Level Milestones -->
+                <div class="app-surface app-surface-hover rounded-3xl p-6 md:p-8 flex flex-col justify-between shadow-xl border border-amber-400/40">
+                    <div>
+                        <div class="flex items-center justify-between mb-6">
+                            <div class="w-14 h-14 rounded-2xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 text-2xl">
+                                <i class="fa-solid fa-gift"></i>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-gradient-to-r from-red-500 to-pink-500 text-white text-xs font-black uppercase">NEW OFFERS</span>
+                        </div>
+                        <h3 class="text-2xl font-black font-outfit text-white mb-2">Play Store Offers &amp; Level Proofs</h3>
+                        <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                            Download featured Google Play games like <strong class="text-white">Arrow Escape Quest</strong>, complete game level milestones, and submit your level proof to earn massive bonus coins!
+                        </p>
+                    </div>
+                    <div class="pt-4 border-t border-gray-800 flex items-center justify-between text-xs font-bold text-amber-400">
+                        <span>Featured Game Offers</span>
+                        <span class="flex items-center gap-1">Up to +10,000 Coins <i class="fa-solid fa-coins text-yellow-400"></i></span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Daily Strike Feature (Real App Card) -->
+            <div class="mt-8 app-surface rounded-3xl p-6 md:p-10 border border-gray-800 flex flex-col lg:flex-row items-center justify-between gap-8 max-w-6xl mx-auto shadow-2xl">
+                <div class="w-full lg:w-1/2 text-center lg:text-left">
+                    <div class="inline-block px-3 py-1 rounded-full bg-yellow-500/10 text-yellow-400 text-xs font-bold mb-3 border border-yellow-500/20">
+                        <i class="fa-solid fa-fire text-orange-500"></i> 7-DAY STREAK ECOSYSTEM
+                    </div>
+                    <h3 class="text-2xl md:text-3xl font-black font-outfit mb-3">Keep Your Daily Strike Active</h3>
+                    <p class="text-gray-400 text-sm md:text-base leading-relaxed">
+                        Consistency pays off in GigBounty! Open the app every consecutive day to claim streak rewards. Complete the full 7-day streak to accumulate up to 700 Bonus Coins!
+                    </p>
+                </div>
+                
+                <!-- Daily Streak Days Display -->
+                <div class="w-full lg:w-1/2 flex justify-start lg:justify-end gap-2 md:gap-3 overflow-x-auto pb-2">
+                    <div class="flex flex-col items-center gap-1.5 min-w-[50px]">
+                        <span class="text-xs text-gray-500 font-bold">Mon</span>
+                        <div class="w-12 h-14 bg-gray-800/80 rounded-2xl flex flex-col items-center justify-center border border-gray-700">
+                            <i class="fa-solid fa-coins text-yellow-500 text-xs mb-1"></i>
+                            <span class="text-xs font-bold text-white">100</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-center gap-1.5 min-w-[50px]">
+                        <span class="text-xs text-gray-500 font-bold">Tue</span>
+                        <div class="w-12 h-14 bg-gray-800/80 rounded-2xl flex flex-col items-center justify-center border border-gray-700">
+                            <i class="fa-solid fa-coins text-yellow-500 text-xs mb-1"></i>
+                            <span class="text-xs font-bold text-white">100</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-center gap-1.5 min-w-[50px]">
+                        <span class="text-xs text-indigo-400 font-bold">Wed</span>
+                        <div class="w-12 h-14 bg-indigo-600 rounded-2xl flex flex-col items-center justify-center border-2 border-indigo-400 shadow-[0_0_15px_rgba(99,102,241,0.5)]">
+                            <i class="fa-solid fa-fire text-yellow-300 text-sm mb-1"></i>
+                            <span class="text-xs font-black text-white">100</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-center gap-1.5 min-w-[50px]">
+                        <span class="text-xs text-gray-500 font-bold">Thu</span>
+                        <div class="w-12 h-14 bg-gray-800/80 rounded-2xl flex flex-col items-center justify-center border border-gray-700">
+                            <i class="fa-solid fa-coins text-yellow-500 text-xs mb-1"></i>
+                            <span class="text-xs font-bold text-white">100</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-center gap-1.5 min-w-[50px]">
+                        <span class="text-xs text-gray-500 font-bold">Fri</span>
+                        <div class="w-12 h-14 bg-gray-800/80 rounded-2xl flex flex-col items-center justify-center border border-gray-700">
+                            <i class="fa-solid fa-coins text-yellow-500 text-xs mb-1"></i>
+                            <span class="text-xs font-bold text-white">100</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-center gap-1.5 min-w-[50px]">
+                        <span class="text-xs text-gray-500 font-bold">Sat</span>
+                        <div class="w-12 h-14 bg-gray-800/80 rounded-2xl flex flex-col items-center justify-center border border-gray-700">
+                            <i class="fa-solid fa-coins text-yellow-500 text-xs mb-1"></i>
+                            <span class="text-xs font-bold text-white">100</span>
+                        </div>
+                    </div>
+                    <div class="flex flex-col items-center gap-1.5 min-w-[50px]">
+                        <span class="text-xs text-yellow-400 font-bold">Sun</span>
+                        <div class="w-12 h-14 bg-gradient-to-t from-yellow-700 to-yellow-500 rounded-2xl flex flex-col items-center justify-center border border-yellow-300 shadow-[0_0_15px_rgba(234,179,8,0.3)]">
+                            <i class="fa-solid fa-crown text-white text-xs mb-1"></i>
+                            <span class="text-xs font-black text-white">100</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 5. Transparent Wallet & Cashout Section -->
+    <section id="wallet" class="py-20 md:py-28 px-4 sm:px-6 relative">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-12 items-center">
+            
+            <!-- Left Info -->
+            <div class="w-full lg:w-1/2 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 text-xs font-bold mb-3 border border-emerald-500/20">
+                    <i class="fa-solid fa-shield-halved"></i> SECURE &amp; VERIFIED REDEMPTIONS
+                </div>
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black font-outfit mb-4">
+                    Fast Withdrawals, <br class="hidden lg:block">
+                    <span class="text-gradient-purple">Zero Hidden Fees</span>
+                </h2>
+                <p class="text-gray-300 text-base md:text-lg mb-8 leading-relaxed">
+                    We believe you should enjoy your hard-earned rewards without delays. Submit your withdrawal request in seconds, track status via in-app history, and receive funds in under 24 hours.
+                </p>
+
+                <!-- 3 Supported Payout Gateways -->
+                <div class="space-y-4 max-w-md mx-auto lg:mx-0 text-left">
+                    <div class="app-surface rounded-2xl p-4 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-purple-500/15 border border-purple-500/30 flex items-center justify-center text-purple-400 text-xl font-bold">
+                            <i class="fa-solid fa-bolt"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-base font-bold text-white">Direct UPI Cash Transfer</h4>
+                            <p class="text-xs text-gray-400">Cash directly transferred to any verified Indian UPI VPA.</p>
+                        </div>
+                    </div>
+
+                    <div class="app-surface rounded-2xl p-4 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/15 border border-emerald-500/30 flex items-center justify-center text-emerald-400 text-xl font-bold">
+                            <i class="fa-brands fa-google-play"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-base font-bold text-white">Google Play Store Redeem Codes</h4>
+                            <p class="text-xs text-gray-400">Digital voucher codes delivered straight to your email inbox.</p>
+                        </div>
+                    </div>
+
+                    <div class="app-surface rounded-2xl p-4 flex items-center gap-4">
+                        <div class="w-12 h-12 rounded-xl bg-amber-500/15 border border-amber-500/30 flex items-center justify-center text-amber-400 text-xl font-bold">
+                            <i class="fa-brands fa-amazon"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-base font-bold text-white">Amazon Gift Cards</h4>
+                            <p class="text-xs text-gray-400">Instant gift card voucher codes for shopping on Amazon India.</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Interactive Card Preview -->
+            <div class="w-full lg:w-1/2 max-w-lg mx-auto">
+                <div class="app-surface rounded-3xl p-6 md:p-8 shadow-2xl border border-gray-700/80">
+                    
+                    <div class="flex items-center justify-between mb-6">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-xl bg-purple-500/20 text-purple-400 flex items-center justify-center text-lg">
+                                <i class="fa-solid fa-wallet"></i>
+                            </div>
+                            <div>
+                                <h3 class="text-lg font-bold text-white">Live Cashout Portal</h3>
+                                <p class="text-xs text-gray-400">Choose your payout amount</p>
+                            </div>
+                        </div>
+                        <span class="text-xs font-bold bg-emerald-500/15 text-emerald-400 px-3 py-1 rounded-full border border-emerald-500/30">
+                            Min ₹10
+                        </span>
+                    </div>
+
+                    <!-- Available Denominations -->
+                    <div class="grid grid-cols-3 gap-3 mb-6">
+                        <div class="bg-[#1A2133] border-2 border-pink-500 rounded-2xl p-4 text-center">
+                            <h4 class="text-2xl font-black text-white font-outfit">₹10</h4>
+                            <p class="text-[10px] text-gray-400 font-bold uppercase mt-1">1000 Coins</p>
+                        </div>
+                        <div class="bg-[#1A2133] border border-gray-700 rounded-2xl p-4 text-center">
+                            <h4 class="text-2xl font-black text-white font-outfit">₹25</h4>
+                            <p class="text-[10px] text-gray-400 font-bold uppercase mt-1">2500 Coins</p>
+                        </div>
+                        <div class="bg-[#1A2133] border border-gray-700 rounded-2xl p-4 text-center">
+                            <h4 class="text-2xl font-black text-white font-outfit">₹50</h4>
+                            <p class="text-[10px] text-gray-400 font-bold uppercase mt-1">5000 Coins</p>
+                        </div>
+                    </div>
+
+
+
+                    <a href="https://play.google.com/store/apps/details?id=com.choco.gigbountyapp&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="btn-gradient w-full py-4 rounded-xl font-bold text-sm tracking-wider uppercase text-white flex items-center justify-center gap-2 shadow-lg">
+                        <i class="fa-brands fa-google-play"></i> Install App to Withdraw
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 6. Weekly Rankings & Leaderboard Section -->
+    <section id="leaderboard" class="py-20 md:py-28 px-4 sm:px-6 bg-[#0B0E17] border-t border-gray-800/80">
+        <div class="max-w-7xl mx-auto flex flex-col lg:flex-row gap-12 items-center">
+            
+            <!-- Left Info -->
+            <div class="w-full lg:w-1/2 text-center lg:text-left">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-green-500/10 border border-green-500/20 text-xs sm:text-sm font-bold text-green-400 mb-4">
+                    <i class="fa-solid fa-stopwatch"></i> Weekly Tournament Active
+                </div>
+                
+                <h2 class="text-3xl sm:text-4xl md:text-5xl font-black font-outfit mb-4">
+                    Compete Weekly &amp; Win <br class="hidden lg:block">
+                    <span class="text-gradient-purple">50,000 Coin Rewards</span>
+                </h2>
+                
+                <p class="text-gray-300 text-base md:text-lg mb-8 leading-relaxed">
+                    Collect Pink Diamonds by completing daily challenges. Rise through the global leaderboard and win massive coin jackpots every week!
+                </p>
+
+                <!-- Top 3 Rewards Table -->
+                <div class="app-surface rounded-2xl p-6 mb-6 shadow-xl max-w-md mx-auto lg:mx-0 text-left">
+                    <h3 class="text-base font-bold text-pink-400 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-trophy text-yellow-400"></i> Top Weekly Prizes
+                    </h3>
+                    <ul class="space-y-3.5">
+                        <li class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <span class="w-8 h-8 rounded-full bg-yellow-500/20 text-yellow-400 border border-yellow-500/40 flex items-center justify-center font-black text-sm">1</span>
+                                <span class="text-white font-bold text-sm md:text-base">1st Place Champion</span>
+                            </div>
+                            <span class="text-yellow-400 font-extrabold text-sm md:text-base">50,000 Coins</span>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <span class="w-8 h-8 rounded-full bg-gray-400/20 text-gray-300 border border-gray-400/40 flex items-center justify-center font-black text-sm">2</span>
+                                <span class="text-white font-bold text-sm md:text-base">2nd Place</span>
+                            </div>
+                            <span class="text-gray-300 font-extrabold text-sm md:text-base">10,000 Coins</span>
+                        </li>
+                        <li class="flex items-center justify-between">
+                            <div class="flex items-center gap-3">
+                                <span class="w-8 h-8 rounded-full bg-orange-700/30 text-orange-400 border border-orange-700/40 flex items-center justify-center font-black text-sm">3</span>
+                                <span class="text-white font-bold text-sm md:text-base">3rd Place</span>
+                            </div>
+                            <span class="text-orange-400 font-extrabold text-sm md:text-base">5,000 Coins</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-pink-500/10 border border-pink-500/20 rounded-xl p-3 text-xs text-pink-300 flex items-start gap-2.5 max-w-md mx-auto lg:mx-0 text-left">
+                    <i class="fa-solid fa-circle-info text-pink-400 mt-0.5"></i>
+                    <span>Minimum 500 Pink Diamonds required to qualify for weekly reward payouts.</span>
+                </div>
+            </div>
+
+            <!-- Right: Podium UI -->
+            <div class="w-full lg:w-1/2 flex justify-center mt-8 lg:mt-0">
+                <div class="flex items-end gap-3 sm:gap-6 h-64 md:h-72">
+                    
+                    <!-- Rank 2 -->
+                    <div class="flex flex-col items-center">
+                        <div class="mb-2 text-center">
+                            <img src="https://api.dicebear.com/7.x/bottts/svg?seed=MR" class="w-12 h-12 md:w-16 md:h-16 rounded-full bg-teal-800 border-2 border-gray-400 mb-1" alt="Rank 2">
+                            <p class="text-xs font-bold text-white">MR</p>
+                            <p class="text-[10px] text-pink-400 font-extrabold flex items-center justify-center gap-1">6 <i class="fa-solid fa-gem text-[8px]"></i></p>
+                        </div>
+                        <div class="w-20 sm:w-24 md:w-28 h-24 md:h-28 bg-gradient-to-t from-gray-800 to-gray-500 rounded-t-2xl flex flex-col items-center pt-2 shadow-lg">
+                            <span class="text-2xl md:text-3xl font-black text-white font-outfit">2</span>
+                            <span class="text-[10px] text-gray-300 font-bold">10,000</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Rank 1 -->
+                    <div class="flex flex-col items-center">
+                        <div class="mb-2 text-center relative">
+                            <i class="fa-solid fa-crown absolute -top-5 left-1/2 -translate-x-1/2 text-yellow-400 text-xl md:text-2xl drop-shadow-md"></i>
+                            <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Sharmil&backgroundColor=ff0000" class="w-14 h-14 md:w-20 md:h-20 rounded-full bg-red-600 border-4 border-yellow-400 mb-1 shadow-2xl" alt="Rank 1">
+                            <p class="text-sm font-black text-white">Sharmil</p>
+                            <p class="text-[11px] text-pink-400 font-extrabold flex items-center justify-center gap-1">10 <i class="fa-solid fa-gem text-[8px]"></i></p>
+                        </div>
+                        <div class="w-24 sm:w-28 md:w-32 h-36 md:h-44 bg-gradient-to-t from-yellow-700 to-yellow-400 rounded-t-2xl flex flex-col items-center pt-3 shadow-[0_0_25px_rgba(250,204,21,0.35)] border-t border-yellow-200">
+                            <span class="text-3xl md:text-4xl font-black text-white font-outfit">1</span>
+                            <span class="text-xs font-black text-yellow-950 bg-yellow-200/90 px-2 py-0.5 rounded-full mt-1">50,000 Coins</span>
+                        </div>
+                    </div>
+
+                    <!-- Rank 3 -->
+                    <div class="flex flex-col items-center">
+                        <div class="mb-2 text-center">
+                            <img src="https://api.dicebear.com/7.x/bottts/svg?seed=Krish" class="w-12 h-12 md:w-16 md:h-16 rounded-full bg-teal-700 border-2 border-orange-400 mb-1" alt="Rank 3">
+                            <p class="text-xs font-bold text-white">Krish</p>
+                            <p class="text-[10px] text-pink-400 font-extrabold flex items-center justify-center gap-1">9 <i class="fa-solid fa-gem text-[8px]"></i></p>
+                        </div>
+                        <div class="w-20 sm:w-24 md:w-28 h-20 md:h-24 bg-gradient-to-t from-orange-950 to-orange-600 rounded-t-2xl flex flex-col items-center pt-2 shadow-lg">
+                            <span class="text-2xl md:text-3xl font-black text-white font-outfit">3</span>
+                            <span class="text-[10px] text-orange-200 font-bold">5,000</span>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 7. Refer & Earn Section -->
+    <section id="refer" class="py-20 md:py-28 px-4 sm:px-6 relative">
+        <div class="max-w-5xl mx-auto app-surface rounded-3xl p-8 md:p-14 border border-purple-500/30 shadow-2xl relative overflow-hidden text-center">
+            
+            <div class="w-16 h-16 rounded-2xl bg-pink-500/20 border border-pink-500/40 text-pink-400 flex items-center justify-center text-3xl mx-auto mb-6">
+                <i class="fa-solid fa-gift"></i>
+            </div>
+
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-black font-outfit mb-4">
+                Invite Friends, <span class="text-gradient-purple">Earn 500 Coins</span> Each
+            </h2>
+            <p class="text-gray-300 text-sm md:text-base max-w-xl mx-auto mb-8 leading-relaxed">
+                Share your unique invite link with friends, classmates, and family. When they register and start completing tasks, you both unlock reward bonuses.
+            </p>
+
+            <div class="inline-flex items-center gap-3 bg-[#1A2133] border border-gray-700 rounded-2xl px-5 py-3 shadow-inner mb-6">
+                <span class="text-xs text-gray-400 uppercase font-bold tracking-wider">Example Code:</span>
+                <span class="text-base font-black text-white tracking-widest font-outfit">BOUNTY2026</span>
+                <button onclick="navigator.clipboard.writeText('BOUNTY2026'); alert('Code copied to clipboard!');" class="text-xs font-bold text-pink-400 hover:text-pink-300 ml-2">
+                    <i class="fa-regular fa-copy"></i>
+                </button>
+            </div>
+
+            <div>
+                <a href="https://play.google.com/store/apps/details?id=com.choco.gigbountyapp&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="btn-gradient inline-flex items-center gap-2 text-white font-bold px-8 py-3.5 rounded-full text-base shadow-xl">
+                    <i class="fa-brands fa-google-play"></i> Get Your Invite Code Now
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 8. Interactive FAQ Accordion -->
+    <section class="py-20 md:py-24 px-4 sm:px-6 bg-[#0B0E17]">
+        <div class="max-w-4xl mx-auto">
+            
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-black font-outfit mb-3">Frequently Asked Questions</h2>
+                <p class="text-gray-400 text-sm">Everything you need to know about GigBounty rewards and payouts.</p>
+            </div>
+
+            <div class="space-y-4">
+                
+                <details class="app-surface rounded-2xl p-5 border border-gray-800 cursor-pointer group">
+                    <summary class="font-bold text-white text-base md:text-lg flex justify-between items-center list-none">
+                        <span>Is the GigBounty app completely free?</span>
+                        <i class="fa-solid fa-chevron-down text-sm text-gray-400 group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-gray-300 text-sm mt-3 leading-relaxed">
+                        Yes, 100%! GigBounty never asks for money, deposits, or credit card details. You earn rewards purely through voluntary task participation, gameplay, and daily check-ins supported by our advertising partners.
+                    </p>
+                </details>
+
+                <details class="app-surface rounded-2xl p-5 border border-gray-800 cursor-pointer group">
+                    <summary class="font-bold text-white text-base md:text-lg flex justify-between items-center list-none">
+                        <span>How fast are UPI and Gift Card withdrawals processed?</span>
+                        <i class="fa-solid fa-chevron-down text-sm text-gray-400 group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-gray-300 text-sm mt-3 leading-relaxed">
+                        Most withdrawal requests are verified and credited within 24 hours. You can review your transaction status directly inside the app under Wallet &gt; Transactions.
+                    </p>
+                </details>
+
+                <details class="app-surface rounded-2xl p-5 border border-gray-800 cursor-pointer group">
+                    <summary class="font-bold text-white text-base md:text-lg flex justify-between items-center list-none">
+                        <span>What is the difference between Coins and Pink Diamonds?</span>
+                        <i class="fa-solid fa-chevron-down text-sm text-gray-400 group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-gray-300 text-sm mt-3 leading-relaxed">
+                        Coins are your primary withdrawal currency, redeemable for UPI cash and Gift Cards. Pink Diamonds are competitive tokens that determine your standing on the Weekly Leaderboard to win top weekly coin prizes.
+                    </p>
+                </details>
+
+                <details class="app-surface rounded-2xl p-5 border border-gray-800 cursor-pointer group">
+                    <summary class="font-bold text-white text-base md:text-lg flex justify-between items-center list-none">
+                        <span>Can I use multiple accounts or VPNs?</span>
+                        <i class="fa-solid fa-chevron-down text-sm text-gray-400 group-open:rotate-180 transition-transform"></i>
+                    </summary>
+                    <p class="text-gray-300 text-sm mt-3 leading-relaxed">
+                        No. To protect genuine earners and maintain policy compliance, we strictly prohibit multi-accounting, VPNs, proxies, and automated emulators. Violations result in permanent account bans.
+                    </p>
+                </details>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 9. Final Download Banner -->
+    <section class="py-16 md:py-24 px-4 sm:px-6 relative">
+        <div class="max-w-5xl mx-auto rounded-3xl p-8 md:p-14 text-center relative overflow-hidden shadow-2xl" style="background: linear-gradient(135deg, #4C1D95 0%, #7C3AED 40%, #BE185D 100%);">
+            
+            <h2 class="text-3xl sm:text-4xl md:text-5xl font-black font-outfit text-white mb-4">
+                Ready to Start Earning Real Rewards?
+            </h2>
+            <p class="text-purple-100 text-base md:text-lg max-w-xl mx-auto mb-8">
+                Join thousands of verified users across India. Download GigBounty today and claim your first streak bonus!
+            </p>
+
+            <a href="https://play.google.com/store/apps/details?id=com.choco.gigbountyapp&pcampaignid=web_share" target="_blank" rel="noopener noreferrer" class="bg-white text-gray-950 hover:bg-gray-100 px-8 py-4 rounded-full font-extrabold text-base md:text-lg inline-flex items-center gap-3 shadow-2xl transition hover:scale-105 active:scale-95">
+                <i class="fa-brands fa-google-play text-xl md:text-2xl text-emerald-600"></i>
+                <span>Download GigBounty on Google Play</span>
+            </a>
+
+        </div>
+    </section>
+
+    <!-- 10. Footer -->
+    <footer class="py-12 md:py-16 border-t border-gray-800 bg-[#06080D]">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col items-center justify-center text-center">
+            
+            <div class="flex items-center gap-3 mb-6">
+                <img src="logo.png" alt="GigBounty Logo" class="w-10 h-10 md:w-12 md:h-12 rounded-full shadow-lg border border-pink-500/30" onerror="this.src='https://api.dicebear.com/7.x/identicon/svg?seed=GigBounty'">
+                <span class="text-xl md:text-2xl font-black tracking-wide text-white font-outfit">GigBounty</span>
+            </div>
+            
+            <!-- Quick Legal & Help Links -->
+            <div class="flex flex-wrap justify-center gap-6 text-xs md:text-sm font-semibold text-gray-400 mb-8">
+                <a href="privacy.html" class="hover:text-pink-400 transition">Privacy Policy</a>
+                <a href="terms.html" class="hover:text-pink-400 transition">Terms of Service</a>
+                <a href="faq.html" class="hover:text-pink-400 transition">FAQ</a>
+                <a href="mailto:support@gigbounty.online" class="hover:text-pink-400 transition">Contact Support (support@gigbounty.online)</a>
+            </div>
+
+            <!-- Google / Apple Disclaimer -->
+            <p class="text-[11px] md:text-xs text-gray-400 max-w-3xl mx-auto mb-6 px-2 leading-relaxed">
+                <strong class="text-gray-300">Disclaimer:</strong> GigBounty provides discretionary user rewards based on skill-based and promotional tasks. Neither Google LLC nor Amazon.com, Inc. is a sponsor of, affiliated with, or responsible for any rewards, promotions, or payouts offered in this application. All payouts are processed securely by GigBounty.
+            </p>
+            
+            <p class="text-gray-400 text-xs md:text-sm font-semibold">© 2026 GigBounty. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Interactive Mockup & Navigation Script -->
+    <script>
+        // Mobile Header Menu Toggle
+        const menuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // App Simulator Tab Switching
+        function switchAppTab(tabName) {
+            // Hide all screens
+            const screens = document.querySelectorAll('.app-screen');
+            screens.forEach(screen => screen.classList.remove('active'));
+
+            // Deactivate all nav buttons
+            const navBtns = document.querySelectorAll('.app-nav-btn');
+            navBtns.forEach(btn => btn.classList.remove('active'));
+
+            // Activate chosen screen and tab
+            const targetScreen = document.getElementById(`screen-${tabName}`);
+            const targetBtn = document.getElementById(`tab-btn-${tabName}`);
+
+            if (targetScreen) targetScreen.classList.add('active');
+            if (targetBtn) targetBtn.classList.add('active');
+        }
+
+        // Mockup Daily Streak Claim action
+        let streakClaimed = false;
+        function claimDailyStreakMockup() {
+            if (streakClaimed) return;
+            streakClaimed = true;
+            
+            const btn = document.getElementById('btn-claim-streak');
+            const btnText = document.getElementById('btn-claim-streak-text');
+            const coinsDisplay = document.getElementById('mockup-coins-display');
+            const inrDisplay = document.getElementById('mockup-inr-display');
+
+            btn.classList.remove('btn-gradient');
+            btn.classList.add('bg-emerald-600', 'cursor-default');
+            btnText.innerText = 'Claimed (+20)';
+
+            let currentCoins = parseInt(coinsDisplay.innerText) || 160;
+            currentCoins += 20;
+            coinsDisplay.innerText = currentCoins;
+            inrDisplay.innerText = '≈ ₹' + (currentCoins / 100).toFixed(2) + ' INR';
+
+            alert('🎉 Daily Streak claimed! +20 Coins added to balance.');
+        }
+
+        // Wallet Mockup Method Toggle (UPI vs Gift Cards)
+        function toggleWalletMockupMethod(method) {
+            const upiTab = document.getElementById('mockup-tab-upi');
+            const cardsTab = document.getElementById('mockup-tab-cards');
+            const upiContent = document.getElementById('mockup-method-upi');
+            const cardsContent = document.getElementById('mockup-method-cards');
+
+            if (method === 'upi') {
+                upiTab.className = 'flex-1 py-1.5 rounded-lg text-xs font-extrabold text-white bg-purple-600 shadow-md transition flex items-center justify-center gap-1.5';
+                cardsTab.className = 'flex-1 py-1.5 rounded-lg text-xs font-bold text-gray-400 hover:text-white transition flex items-center justify-center gap-1.5';
+                upiContent.classList.remove('hidden');
+                cardsContent.classList.add('hidden');
+            } else {
+                cardsTab.className = 'flex-1 py-1.5 rounded-lg text-xs font-extrabold text-white bg-purple-600 shadow-md transition flex items-center justify-center gap-1.5';
+                upiTab.className = 'flex-1 py-1.5 rounded-lg text-xs font-bold text-gray-400 hover:text-white transition flex items-center justify-center gap-1.5';
+                cardsContent.classList.remove('hidden');
+                upiContent.classList.add('hidden');
+            }
+        }
+
+        // Select Withdraw Amount Chip
+        function selectWithdrawMockup(amount, coins, element) {
+            const chips = document.querySelectorAll('.withdraw-chip');
+            chips.forEach(c => {
+                c.classList.remove('border-2', 'border-pink-500');
+                c.classList.add('border', 'border-gray-700');
+            });
+            element.classList.remove('border-gray-700');
+            element.classList.add('border-2', 'border-pink-500');
+        }
+
+        // Mockup Refer Modal
+        function openReferModalMockup() {
+            alert('🎁 Refer & Earn: Share your referral code "BOUNTY2026" with friends. When they sign up, you both get 500 Coins!');
+        }
+    </script>
+</body>
+</html>
