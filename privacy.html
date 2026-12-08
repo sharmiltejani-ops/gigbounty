@@ -69,9 +69,9 @@
                 </li>
                 <li><strong class="text-white">Task, Mini-Game, Earning &amp; Reward Data:</strong> We record your in-app balances (Coins, Pink Diamonds), mini-game and task completions (including Block Blast, Fruit Slash, Math Quizzes, Word Puzzles, Surveys, App Offers, and Daily Check-ins/Streaks), transaction history, and Leaderboard rankings.</li>
                 <li><strong class="text-white">App Offer Verification &amp; External Level Proof Data:</strong> When you participate in featured App Offers (such as Google Play app/game milestones), GigBounty may check the installation status of the specific featured offer package solely to verify offer completion and enable reward claims; we do <strong class="text-white">not</strong> collect or upload a list of your other installed applications. If you choose to click <strong class="text-white">"Submit Level Proof"</strong> or <strong class="text-white">"Submit App Proof"</strong>, your User ID (UID), Display Name/Email, and target app identifier are passed to our external proof verification web portal (<a href="https://proofsubmitgigbountyaapp.netlify.app/" class="text-pink-400 hover:underline" target="_blank">proofsubmitgigbountyaapp.netlify.app</a>), where you may voluntarily upload a screenshot and verification notes. Once verified by our team, your account's claim status is updated in our database so you can tap <strong class="text-white">"Claim Coins"</strong> inside the app.</li>
-                <li><strong class="text-white">Push Notification Token (FCM):</strong> With your permission (Android 13+ Notification permission), we collect and store a Firebase Cloud Messaging (FCM) device token linked to your account UID solely to send you targeted alerts—including when the app is closed—when your verified app task coins are ready to claim.</li>
+                <li><strong class="text-white">Push Notification Token (FCM) &amp; Background Reward Checks:</strong> With your permission (Android 13+ Notification permission), we collect and store a Firebase Cloud Messaging (FCM) device token linked to your account UID and run periodic background status checks (via Android WorkManager) solely to send you targeted alerts—including when the app is closed—when your verified app task coins are ready to claim.</li>
                 <li><strong class="text-white">Referral Program Data:</strong> We generate a unique referral code linked to your account and track successful invite completions to award bonus reward coins.</li>
-                <li><strong class="text-white">Device Integrity, Region &amp; Anti-Fraud Data:</strong> To protect the app from bots, emulator automation, multiple account abuse, and region/VPN spoofing, we collect technical data such as device model, OS version, IP address, screen resolution, active session tokens, and non-precise region indicators (system timezone, device locale, and carrier/SIM ISO country code) solely to apply regional currency/reward rates (<strong class="text-white">INR</strong> or <strong class="text-white">USD</strong>) and detect the presence of VPNs, proxies, and developer debugging environments.</li>
+                <li><strong class="text-white">Device Integrity, Region &amp; Anti-Fraud Data:</strong> To protect the app from bots, emulator automation, multiple account abuse, and region/VPN spoofing, we collect technical data such as device model, OS version, IP address, screen resolution, active session tokens, and non-precise region indicators (system timezone, device locale, and carrier/SIM ISO country code) solely to apply regional currency/reward rates (<strong class="text-white">INR</strong> or <strong class="text-white">USD</strong>) and detect the presence of VPNs, proxies, ad-blockers/Private DNS tampering, and developer debugging environments.</li>
                 <li><strong class="text-white">Advertising Data:</strong> Our advertising partners—Google AdMob and Unity Ads (via AdMob mediation and real-time bidding)—may collect your resettable Google Advertising ID (GAID), IP address, device specifications, and ad interaction metrics to deliver and measure ad performance. See Section 5 for full details.</li>
             </ul>
 
@@ -100,6 +100,7 @@
                 <li><strong class="text-white">Firebase Realtime Database &amp; Cloud Firestore:</strong> Cloud database storage for profiles, balances, and reward history.</li>
                 <li><strong class="text-white">Firebase Remote Config:</strong> Dynamic configuration and app feature updates.</li>
                 <li><strong class="text-white">Firebase Cloud Messaging (FCM):</strong> Targeted push notifications to alert you when your verified task rewards are ready to claim.</li>
+                <li><strong class="text-white">Firebase App Check (reCAPTCHA):</strong> Protects backend endpoints and API requests from automated abuse and unauthorized traffic.</li>
                 <li><strong class="text-white">Firebase Crashlytics &amp; Analytics:</strong> Performance monitoring, crash diagnosis, and app stability.</li>
                 <li><strong class="text-white">Google AdMob:</strong> Primary mobile advertising platform and mediation manager.</li>
                 <li><strong class="text-white">Unity Ads (Unity Technologies):</strong> Real-time bidding mediation advertising partner.</li>
@@ -130,7 +131,7 @@
             <h2 class="text-xl sm:text-2xl font-bold text-white mt-10 mb-4">6. Platform Integrity &amp; Anti-Fraud Controls</h2>
             <p class="text-gray-300 text-base mb-4">To ensure a fair reward ecosystem for all genuine users and prevent exploitation:</p>
             <ul class="list-disc pl-6 space-y-3 text-gray-300 text-base mb-6">
-                <li><strong class="text-white">VPN &amp; Proxy Prevention:</strong> GigBounty detects and blocks VPNs, proxies, and IP-masking tools. Using VPNs or proxy networks is strictly prohibited and may result in withdrawal rejection or account suspension.</li>
+                <li><strong class="text-white">VPN, Proxy &amp; Ad-Blocker Prevention:</strong> GigBounty detects and blocks VPNs, proxies, IP-masking tools, and network/DNS ad-blockers. Using VPNs, proxy networks, or ad-blocking filters to bypass ads or spoof regions is strictly prohibited and may result in withdrawal rejection or account suspension.</li>
                 <li><strong class="text-white">Emulator &amp; Debugging Detection:</strong> The app restricts execution in emulators, virtual sandbox environments, or devices with active USB debugging to prevent automated script abuse.</li>
                 <li><strong class="text-white">Single Session Control:</strong> Each account is tied to an active session token. Simultaneous logins on multiple devices are automatically terminated to safeguard your coin balance.</li>
             </ul>
@@ -147,7 +148,7 @@
 
             <!-- 8. Data Retention -->
             <h2 class="text-xl sm:text-2xl font-bold text-white mt-10 mb-4">8. Data Retention</h2>
-            <p class="text-gray-300 text-base mb-6">We retain your profile and reward activity while your account is active. When you initiate an account deletion request, your data is processed and permanently wiped from our active databases within <strong class="text-white">7 business days</strong>, except where statutory Indian financial or legal retention applies.</p>
+            <p class="text-gray-300 text-base mb-6">We retain your profile and reward activity while your account is active. When you initiate an account deletion request, your data is processed and permanently wiped from our active databases within <strong class="text-white">7 business days</strong>, except where statutory financial, tax, anti-fraud, or legal retention applies.</p>
 
             <!-- 9. Account & Data Deletion -->
             <h2 class="text-xl sm:text-2xl font-bold text-white mt-10 mb-4">9. Account &amp; Data Deletion (Google Play Compliance)</h2>
@@ -182,7 +183,7 @@
 
             <!-- 14. Grievance Officer & Contact Us -->
             <h2 class="text-xl sm:text-2xl font-bold text-white mt-10 mb-4">14. Grievance Redressal &amp; Contact Us</h2>
-            <p class="text-gray-300 text-base mb-4">GigBounty is operated in India. In compliance with Indian Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021, if you have questions, feedback, or grievance requests concerning your data, please contact our support desk:</p>
+            <p class="text-gray-300 text-base mb-4">GigBounty is operated in India. In compliance with Indian Information Technology (Intermediary Guidelines and Digital Media Ethics Code) Rules, 2021 and applicable international privacy regulations (including GDPR / UK GDPR), if you have questions, feedback, data rights requests, or grievance notices concerning your personal data, please contact our support desk:</p>
             <div class="bg-dark-900 p-4 rounded-2xl border border-slate-800 text-slate-300 text-sm space-y-1 mb-6">
                 <p><strong class="text-white">Platform:</strong> GigBounty</p>
                 <p><strong class="text-white">Email:</strong> <a href="mailto:support@gigbounty.online" class="text-pink-400 hover:underline">support@gigbounty.online</a></p>
